@@ -24,12 +24,3 @@ jobs:
       - name: Test 🚨
         run: npm test
 
-              # 👇 This step will always fail
-      - name: Force fail ❌
-        run: exit 1
-
-      - name: Build 🏗️
-        run: npm run build
-
-      - name: Test 🚨
-        run: npm test
