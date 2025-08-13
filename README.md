@@ -23,3 +23,5 @@ Then, require the package and use it like so:
 ## License
 
 MIT
+
+[![Node CI](https://github.com/HabibaUrmi/null_or_empty_practise/actions/workflows/whatever.yml/badge.svg)](https://github.com/HabibaUrmi/null_or_empty_practise/actions/workflows/whatever.yml)
